@@ -1,0 +1,12 @@
+{
+  "model": "distilbert",
+  "accuracy": 0.8898742896504219,
+  "macro_f1": 0.7522161097166666,
+  "per_class_f1": {
+    "negative": 0.814,
+    "neutral": 0.49,
+    "positive": 0.953
+  },
+  "train_time_s": 840.7,
+  "infer_time_s": 89.86
+}

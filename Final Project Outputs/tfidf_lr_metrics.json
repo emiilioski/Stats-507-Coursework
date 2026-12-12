@@ -1,0 +1,12 @@
+{
+  "model": "tfidf_lr",
+  "accuracy": 0.8700706044429137,
+  "macro_f1": 0.7078022996713972,
+  "per_class_f1": {
+    "negative": 0.757,
+    "neutral": 0.427,
+    "positive": 0.94
+  },
+  "train_time_s": 27.0,
+  "infer_time_s": 1.11
+}

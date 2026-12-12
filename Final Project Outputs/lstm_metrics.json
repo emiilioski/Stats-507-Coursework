@@ -1,0 +1,12 @@
+{
+  "model": "lstm",
+  "accuracy": 0.858360599276735,
+  "macro_f1": 0.7062527283548244,
+  "per_class_f1": {
+    "negative": 0.756,
+    "neutral": 0.429,
+    "positive": 0.934
+  },
+  "train_time_s": 313.3,
+  "infer_time_s": 1.82
+}
